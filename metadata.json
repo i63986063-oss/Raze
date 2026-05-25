@@ -1,0 +1,6 @@
+{
+  "name": "RAZE Activewear",
+  "description": "Site oficial da RAZE. Roupas esportivas de alta performance, coleções de inverno, casual e a Coleção Especial Copa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
